@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="180" y2="180">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="40" fill="url(#bg)"/>
+  <circle cx="90" cy="90" r="58" stroke="url(#ring)" stroke-width="8" fill="none"/>
+  <circle cx="90" cy="90" r="6" fill="#5eead4"/>
+  <!-- hour hand -->
+  <line x1="90" y1="90" x2="90" y2="58" stroke="#f0f4ff" stroke-width="7" stroke-linecap="round"/>
+  <!-- minute hand -->
+  <line x1="90" y1="90" x2="118" y2="90" stroke="#5eead4" stroke-width="5" stroke-linecap="round"/>
+  <!-- ticks -->
+  <circle cx="90" cy="38" r="3" fill="#94a3b8"/>
+  <circle cx="90" cy="142" r="3" fill="#94a3b8"/>
+  <circle cx="38" cy="90" r="3" fill="#94a3b8"/>
+  <circle cx="142" cy="90" r="3" fill="#94a3b8"/>
+</svg>
